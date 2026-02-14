@@ -1,4 +1,40 @@
+# Core ML
+scikit-learn
+xgboost
+pandas
+numpy
+
+# NLP
+nltk
+spacy
+textstat
+
+# BigQuery (if using StackOverflow dataset)
 google-cloud-bigquery
 google-auth
-pandas
 pyarrow
+
+# Visualization
+matplotlib
+seaborn
+
+# Model Explainability
+shap
+
+# Vector Store (optional for Phase 2)
+faiss-cpu
+chromadb
+
+# LLM / Agent (Phase 2)
+transformers
+sentence-transformers
+langchain
+langgraph
+
+# UI
+streamlit
+gradio
+
+# Utilities
+python-dotenv
+tqdm
